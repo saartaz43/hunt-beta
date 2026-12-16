@@ -1,0 +1,6 @@
+{
+  "name": "THE HUNT",
+  "description": "THE HUNT — لعبة رعب وبقاء ثلاثية الأبعاد فردية وجماعية عبر عشرة مستويات مرعبة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
